@@ -1,0 +1,1 @@
+Welcome to the angularmotoko wiki! This is for the documentation explaining the changes made in order to enable Angular 16 to run in a front-end canister, and communicate with a Motoko back-end canister.
